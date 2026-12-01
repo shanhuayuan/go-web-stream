@@ -1,2 +1,2 @@
-# gopher-mq
-基础设施之消息队列
+# go-web-stream
+基础设施之前后端事件流
